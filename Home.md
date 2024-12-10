@@ -1,0 +1,2 @@
+Welcome to the bookku wiki!
+* https://patorjk.com/software/taag/#p=display&f=Colossal&t=Bookku - used to generate [src/main/resources/banner.txt](https://github.com/pawelcegla/bookku/blob/main/src/main/resources/banner.txt)
