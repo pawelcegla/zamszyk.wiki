@@ -1,2 +1,2 @@
-Welcome to the bookku wiki!
-* https://patorjk.com/software/taag/#p=display&f=Colossal&t=Bookku - used to generate [src/main/resources/banner.txt](https://github.com/pawelcegla/bookku/blob/main/src/main/resources/banner.txt)
+Welcome to the zamszyk wiki!
+* https://patorjk.com/software/taag/#p=display&f=DOS+Rebel&t=Zamszyk - used to generate [README.md](/pawelcegla/zamszyk/tree/main/README.md) & [banner.txt](/pawelcegla/zamszyk/tree/main/src/main/resources/banner.txt)
